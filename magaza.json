@@ -1,5 +1,5 @@
 {
-  "revision": "ilk-surum",
+  "revision": "2ff80120-b2a8-4eb8-8431-ee14ef368e50",
   "products": [
     {
       "name": "Yılbaşı Ağaçları",
@@ -210,27 +210,15 @@
     "urun-4",
     "urun-5",
     "urun-6",
-    "urun-7",
     "urun-8",
     "urun-9",
     "urun-10",
     "urun-11",
     "urun-12",
-    "urun-13",
     "urun-14",
-    "urun-15",
     "urun-16"
   ],
   "slides": [
-    {
-      "title": "Yılbaşı Neşesi",
-      "em": "Gökhan Oyuncak’ta!",
-      "desc": "Yılbaşı ağaçları, renkli şapkalar, ağaç süsleri ve kar küreleriyle yeni yıla hazırlanın.",
-      "img": "/assets/magaza/f727494ab7ccfd87.jpg",
-      "cat": "Hediyelikler",
-      "storePhoto": true,
-      "id": "tanitim-1"
-    },
     {
       "title": "Neşeli Oyuncak Dünyasına",
       "em": "Hoş Geldiniz!",
@@ -248,15 +236,6 @@
       "fallbackImg": "/assets/magaza/961a5b3ed919e11e.jpg",
       "cat": "Aile oyunları",
       "id": "tanitim-3"
-    },
-    {
-      "title": "Küçük Arabalar,",
-      "em": "Büyük Maceralar!",
-      "desc": "Hot Wheels ve kumandalı araç koleksiyonumuza göz atın.",
-      "img": "/assets/magaza/7c8c6fe5026b1460.jpg",
-      "cat": "Arabalar",
-      "storePhoto": true,
-      "id": "tanitim-4"
     }
   ],
   "videos": [
@@ -320,5 +299,6 @@
       "source": "https://commons.wikimedia.org/wiki/File:Corgi_Ice_Cream_Van_with_chime_(Music_Box_Toy_Car).webm",
       "original": true
     }
-  ]
+  ],
+  "edition": 1
 }
