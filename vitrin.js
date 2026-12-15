@@ -1,3 +1,4 @@
+import { trackProductView } from "/analitik.js";
 import { loadStore, showLoadError } from "/magaza-verisi.js";
 function start(data) {
   const products = data.products.filter((p) => !p.hidden);
@@ -146,6 +147,7 @@ function start(data) {
         "Merhaba, " + p.name + " hakkında bilgi alabilir miyim?",
       );
     $("detail").showModal();
+    trackProductView(p);
   }
   function pageSize() {
     return innerWidth <= 690 ? 4 : innerWidth <= 1050 ? 6 : 5;
