@@ -17,7 +17,7 @@ function propose(arr,k,x,y,c,r,w0,d0){
  const p={k,x,y,w,d,c,r,z:0};const under=cells(p).map(([a,b])=>at(arr,a,b));
  if(ground.has(k)){if(under.some(Boolean))return null;return p;}
  const z=under[0]?under[0].z+1:0;
- if(z>=6||under.some(t=>(t?t.z+1:0)!==z||t&&!stackable.has(t.k)))return null;
+ if(z>=7||under.some(t=>(t?t.z+1:0)!==z||t&&!stackable.has(t.k)))return null;
  p.z=z;return p;
 }
 function canRemove(p){return cells(p).every(([x,y])=>at(pieces,x,y)===p);}
@@ -68,7 +68,7 @@ function template(kind){const out=[];const add=(k,x,y,c=0,r=0)=>{const p=propose
  if(kind==="city"||kind==="garden"){add("tree",5,1,3);add("tree",6,2,3);add("flower",4,1,4);add("flower",4,2,1);add("flower",4,3,5);add("grass",5,2,3);add("person",6,3,5);}
  return out;}
  function applyTemplate(k){if(pieces.length&&!ask("Mevcut sahne örnekle değiştirilsin mi?"))return;snap();pieces=template(k);draw();say("Örnek hazır! İstediğin parçayı değiştir.");}
- function validate(parsed){const list=Array.isArray(parsed)?parsed:parsed.pieces;if(!Array.isArray(list)||list.length>384)throw Error("save");const out=[];for(const p of list){const k=p.k||"block";if(!known.has(k))throw Error("type");const q=propose(out,k,p.x,p.y,p.c,p.r??0,p.w,p.d);if(!q||q.z!==p.z)throw Error("placement");out.push(q);}return out;}
+ function validate(parsed){const list=Array.isArray(parsed)?parsed:parsed.pieces;if(!Array.isArray(list)||list.length>448)throw Error("save");const out=[];for(const p of list){const k=p.k||"block";if(!known.has(k))throw Error("type");const q=propose(out,k,p.x,p.y,p.c,p.r??0,p.w,p.d);if(!q||q.z!==p.z)throw Error("placement");out.push(q);}return out;}
  colors.forEach((c,i)=>{const b=doc.createElement("button");b.className="swatch";b.style.background=c[1];b.setAttribute("aria-label",c[0]);b.title=c[0];b.onclick=()=>{col=i;erase=false;controls();};$("palette").append(b);});
  parts.forEach(p=>{const b=doc.createElement("button");b.className="part";b.dataset.k=p[0];b.textContent=p[1]+" "+p[2];b.onclick=()=>{sel=p[0];rot=0;erase=false;controls();say("Şimdi oyun alanına dokun.");};$("parts").append(b);});
  board.addEventListener("click",e=>{const t=e.target.closest("[data-x]");if(t){let x=+t.dataset.x,y=+t.dataset.y,index=t.dataset.piece===undefined?undefined:+t.dataset.piece;act(x,y,index);}});
@@ -78,6 +78,6 @@ function template(kind){const out=[];const add=(k,x,y,c=0,r=0)=>{const p=propose
  $("save").onclick=()=>{try{store.setItem("gokhan-mini-sehir-v2",JSON.stringify({pieces,theme}));say("Şehrin bu cihazda kaydedildi.");}catch{say("Tarayıcı kaydetmeye izin vermedi.");}};
  $("load").onclick=()=>{try{const raw=store.getItem("gokhan-mini-sehir-v2")||store.getItem("gokhan-blok-dunyasi-v1");if(!raw){say("Henüz kayıt yok.");return;}const parsed=JSON.parse(raw),next=validate(parsed);if(pieces.length&&!ask("Kayıtlı şehir açılsın mı?"))return;snap();pieces=next;theme=["park","town","beach"].includes(parsed.theme)?parsed.theme:"park";controls();draw();say("Şehrin açıldı.");}catch{say("Kayıt açılamadı.");}};
  // Show a colorful, editable starter scene on first visit, with no tracking.
- pieces=template("city");controls();draw();
+ pieces=template("city").filter(p=>!(p.k==="flower"&&p.y!==1)&&!(p.k==="road"&&p.x>4));controls();draw();
  return {propose,template,validate,taskState,get pieces(){return pieces;},get theme(){return theme;},act};
 })(document, {getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)}, message=>window.confirm(message));
