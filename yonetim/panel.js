@@ -385,6 +385,9 @@ function menu() {
     b.append(glyph(i), box, el("span", "›", "arr"));
     view.append(b);
   });
+  const stats = external("Ziyaretçi istatistikleri · Google Analytics ↗", "https://analytics.google.com/analytics/web/");
+  stats.className = "menu-item";
+  view.append(stats);
   const settings = el("details");
   settings.append(
     el("summary", "Bağlantı ve taslak"),
