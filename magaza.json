@@ -1,5 +1,5 @@
 {
-  "revision": "2ff80120-b2a8-4eb8-8431-ee14ef368e50",
+  "revision": "0e170614-ab7f-4965-a046-eed4ab2fa842",
   "products": [
     {
       "name": "Yılbaşı Ağaçları",
@@ -201,6 +201,24 @@
       "photoType": "store",
       "id": "urun-16",
       "hidden": false
+    },
+    {
+      "id": "c181ae64-f588-4a52-95ee-395879ea19ef",
+      "desc": "Speed Racing – 1:10 uzaktan kumandalı yarış arabası",
+      "name": "Speed Racing – 1:10 uzaktan kumandalı yarış arabası",
+      "category": "Arabalar",
+      "hidden": false,
+      "img": "/media/f99a8b182a41f5b840a6e4efb80f3815e1bbf5dc.jpg",
+      "representative": false
+    },
+    {
+      "id": "dc9889f2-7de3-48f2-9311-5d5723ef3a41",
+      "desc": "Şimşek – 1:16 şarjlı uzaktan kumandalı araba",
+      "name": "Şimşek1-16",
+      "category": "Arabalar",
+      "hidden": false,
+      "img": "/media/ecccfb59ab59f10e3839d06cfb266a583aef2946.jpg",
+      "representative": false
     }
   ],
   "featured": [
@@ -216,7 +234,9 @@
     "urun-11",
     "urun-12",
     "urun-14",
-    "urun-16"
+    "urun-16",
+    "c181ae64-f588-4a52-95ee-395879ea19ef",
+    "dc9889f2-7de3-48f2-9311-5d5723ef3a41"
   ],
   "slides": [
     {
@@ -300,5 +320,5 @@
       "original": true
     }
   ],
-  "edition": 1
+  "edition": 2
 }
