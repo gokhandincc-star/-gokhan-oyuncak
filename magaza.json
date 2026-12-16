@@ -1,5 +1,5 @@
 {
-  "revision": "0e170614-ab7f-4965-a046-eed4ab2fa842",
+  "revision": "5fc485ea-c9de-4a46-8d91-a85840ed6aae",
   "products": [
     {
       "name": "Yılbaşı Ağaçları",
@@ -249,6 +249,17 @@
       "id": "tanitim-2"
     },
     {
+      "id": "43fa588e-f602-4125-a8fd-ce7f64a55dca",
+      "desc": "",
+      "title": "Şimşek – 1:16 şarjlı uzaktan kumandalı araba",
+      "em": "Uzaktan kumandalı",
+      "cat": "Arabalar",
+      "illustration": false,
+      "storePhoto": true,
+      "representative": false,
+      "img": "/media/f99a8b182a41f5b840a6e4efb80f3815e1bbf5dc.jpg"
+    },
+    {
       "title": "Ailece",
       "em": "Oyun Zamanı!",
       "desc": "Monopoly ve diğer aile oyunlarını keşfedin.",
@@ -320,5 +331,5 @@
       "original": true
     }
   ],
-  "edition": 2
+  "edition": 3
 }
