@@ -1,5 +1,5 @@
 {
-  "revision": "5fc485ea-c9de-4a46-8d91-a85840ed6aae",
+  "revision": "eaba5eb0-e4d7-49fd-baab-23de870a4e3c",
   "products": [
     {
       "name": "Yılbaşı Ağaçları",
@@ -219,9 +219,118 @@
       "hidden": false,
       "img": "/media/ecccfb59ab59f10e3839d06cfb266a583aef2946.jpg",
       "representative": false
+    },
+    {
+      "id": "duman-147625",
+      "name": "Duman Efektli Şarjlı Araba",
+      "category": "Arabalar",
+      "desc": "Uzaktan kumandalı, duman efektli oyuncak araba · Duman katalog ürünü; stok için bilgi alın",
+      "img": "https://www.dumanoyuncak.com/image/cache/catalog/winka/DMN27-19T/1-315x355.jpg",
+      "source": "https://www.dumanoyuncak.com/index.php?route=product/product&path=281&product_id=147625",
+      "color": "#80d8fb",
+      "catalogPhoto": true,
+      "photoType": "catalog",
+      "hidden": false,
+      "representative": false
+    },
+    {
+      "id": "duman-143656",
+      "name": "Kumandalı Şehir Otobüsü",
+      "category": "Arabalar",
+      "desc": "1:30 ölçekli, şarjlı uzaktan kumandalı otobüs · Duman katalog ürünü; stok için bilgi alın",
+      "img": "https://www.dumanoyuncak.com/image/cache/catalog/winka/DMN838-B6/1-315x355.jpg",
+      "source": "https://www.dumanoyuncak.com/index.php?route=product/product&path=281&product_id=143656",
+      "color": "#80d8fb",
+      "catalogPhoto": true,
+      "photoType": "catalog",
+      "hidden": false,
+      "representative": false
+    },
+    {
+      "id": "duman-141675",
+      "name": "Hot Wheels XL Tekli Arabalar",
+      "category": "Arabalar",
+      "desc": "Hot Wheels XL serisi oyuncak arabalar · Duman katalog ürünü; stok için bilgi alın",
+      "img": "https://www.dumanoyuncak.com/image/cache/catalog/winka/MATTEL-JKL02/1-315x355.jpg",
+      "source": "https://www.dumanoyuncak.com/index.php?route=product/product&product_id=141675",
+      "color": "#80d8fb",
+      "catalogPhoto": true,
+      "photoType": "catalog",
+      "hidden": false,
+      "representative": false
+    },
+    {
+      "id": "duman-131348",
+      "name": "Masal Anlatan Kostümlü Bebeğim",
+      "category": "Bebekler",
+      "desc": "Masal anlatan kostümlü oyuncak bebek · Duman katalog ürünü; stok için bilgi alın",
+      "img": "https://www.dumanoyuncak.com/image/cache/catalog/winka/ERP662188/ERP662188%20(1)-315x355.jpg",
+      "source": "https://www.dumanoyuncak.com/index.php?route=product/product&product_id=131348",
+      "color": "#ff9acb",
+      "catalogPhoto": true,
+      "photoType": "catalog",
+      "hidden": false,
+      "representative": false
+    },
+    {
+      "id": "duman-120964",
+      "name": "Heroes Toys İnşaat Seti",
+      "category": "Yapı setleri",
+      "desc": "Tek katlı, üç blok inşaat oyun seti · Duman katalog ürünü; stok için bilgi alın",
+      "img": "https://www.dumanoyuncak.com/image/cache/catalog/winka/ERN-2023/ERN-2023-315x355.jpg",
+      "source": "https://www.dumanoyuncak.com/index.php?route=product/product&product_id=120964",
+      "color": "#ffe276",
+      "catalogPhoto": true,
+      "photoType": "catalog",
+      "hidden": false,
+      "representative": false
+    },
+    {
+      "id": "duman-148012",
+      "name": "Uyku Arkadaşım Ayıcık",
+      "category": "Peluşlar",
+      "desc": "35 cm peluş ayıcık · Duman katalog ürünü; stok için bilgi alın",
+      "img": "https://www.dumanoyuncak.com/image/cache/catalog/winka/OTU03007-35CM/OTU03007-315x355.jpg",
+      "source": "https://www.dumanoyuncak.com/index.php?route=product/product&path=80_244&product_id=148012",
+      "color": "#ffd28f",
+      "catalogPhoto": true,
+      "photoType": "catalog",
+      "hidden": false,
+      "representative": false
+    },
+    {
+      "id": "duman-108073",
+      "name": "Moli Dedektif",
+      "category": "Aile oyunları",
+      "desc": "Dedektif temalı kutu oyunu · Duman katalog ürünü; stok için bilgi alın",
+      "img": "https://www.dumanoyuncak.com/image/cache/catalog/winka/MOL%C4%B01292/MOL%C4%B01292-315x355.jpg",
+      "source": "https://www.dumanoyuncak.com/index.php?route=product/product&path=76_161&product_id=108073",
+      "color": "#c4b0ff",
+      "catalogPhoto": true,
+      "photoType": "catalog",
+      "hidden": false,
+      "representative": false
+    },
+    {
+      "id": "duman-130641",
+      "name": "Reversi",
+      "category": "Aile oyunları",
+      "desc": "Strateji kutu oyunu · Duman katalog ürünü; stok için bilgi alın",
+      "img": "https://www.dumanoyuncak.com/image/cache/catalog/winka/KS25118/Screenshot_14-315x355.jpg",
+      "source": "https://www.dumanoyuncak.com/index.php?route=product/product&path=76_161&product_id=130641",
+      "color": "#c4b0ff",
+      "catalogPhoto": true,
+      "photoType": "catalog",
+      "hidden": false,
+      "representative": false
     }
   ],
   "featured": [
+    "duman-147625",
+    "duman-131348",
+    "duman-148012",
+    "duman-120964",
+    "duman-108073",
     "urun-1",
     "urun-2",
     "urun-3",
@@ -236,7 +345,10 @@
     "urun-14",
     "urun-16",
     "c181ae64-f588-4a52-95ee-395879ea19ef",
-    "dc9889f2-7de3-48f2-9311-5d5723ef3a41"
+    "dc9889f2-7de3-48f2-9311-5d5723ef3a41",
+    "duman-143656",
+    "duman-141675",
+    "duman-130641"
   ],
   "slides": [
     {
@@ -331,5 +443,5 @@
       "original": true
     }
   ],
-  "edition": 3
+  "edition": 4
 }
